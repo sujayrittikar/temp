@@ -1,0 +1,1 @@
+The article reports a series of military events regarding the invasion of Russia. Towards the end, the failure of the Minsk agreement is attributed as the principal failure for the decision of Russia to invade.
